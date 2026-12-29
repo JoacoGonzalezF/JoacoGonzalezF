@@ -1,16 +1,46 @@
-## Hi there 👋
+# ¡Hola! Soy Joaquín González Fuentes 👋
 
-<!--
-**JoacoGonzalezF/JoacoGonzalezF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Analista de Sistemas graduado en ORT Argentina.
 
-Here are some ideas to get you started:
+💻 Me interesa el desarrollo de software y la creación
+de aplicaciones que resuelvan problemas reales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Actualmente busco mi primera oportunidad profesional
+como Desarrollador de Software Junior o Trainee.
+
+## 🛠️ Tecnologías
+
+### Experiencia práctica reciente
+- Flutter y Dart
+- Firebase y Cloud Firestore
+- Git y GitHub
+
+### Conocimientos académicos
+- Java
+- JavaScript
+- HTML y CSS
+- SQL
+
+### Herramientas
+- Visual Studio Code
+- Android Studio
+
+## 📂 Proyecto destacado
+
+### Sistema de Gestión de Insumos de Laboratorio
+
+Aplicación desarrollada en equipo como proyecto
+académico en ORT Argentina.
+
+Participé en:
+- Desarrollo de pantallas para registrar insumos.
+- Registro de consumos.
+- Integración de funcionalidades de stock con Firebase.
+- Trabajo colaborativo mediante Git y GitHub.
+
+🔗 [Ver repositorio](https://github.com/francescamassollo-ort/tpfinal-grupo2-ort)
+
+## 📫 Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/joaquin-gonzalez-fuentes/)
+- Email: joacogonzalez.jgf@gmail.com
